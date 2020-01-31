@@ -6,6 +6,7 @@ You can update by using the Pycom updater, and selecting a manual package
 
 You should use the notation GXX, where XX is the GPIO PIN number you wish to use. For example:
 
-`led = Pin('G14', Pin.OUT)
-
-led.value(1)`
+```
+led = Pin('G14', Pin.OUT)
+led.value(1)
+```
