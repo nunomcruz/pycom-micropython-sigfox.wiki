@@ -8,9 +8,13 @@ You can update by using the Pycom updater, and selecting a manual package, or us
 
 ## What's the PIN mapping used?
 
-You should use the notation GXX, where XX is the GPIO PIN number you wish to use. For example:
+You should use the notation GXX (from expansion board), where XX is the GPIO PIN number you wish to use. For example:
 
 ```python
 led = Pin('G14', Pin.OUT)
 led.value(1)
 ```
+
+## How can I enter safe boot?
+
+Pull IO25 to 3v3.
